@@ -1,0 +1,40 @@
+# Virtual environments & uv
+.venv/
+
+# Secrets, environment variables & local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+config/secrets.*
+config/*.local.yaml
+credentials*.json
+
+# Local datasets & trained model artifacts
+data/*.csv
+models/*.joblib
+
+# Python, test & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+logs/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

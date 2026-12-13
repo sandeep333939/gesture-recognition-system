@@ -1,0 +1,28 @@
+[project]
+name = "hand-gesture-control"
+version = "0.1.0"
+description = "Local, zero-cost hand gesture recognition and Windows action control pipeline."
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python>=4.10.0",
+    "mediapipe>=1.0.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "joblib>=1.4.0",
+    "pyyaml>=6.0.2",
+    "pynput>=1.7.7",
+    "pycaw>=20260921; sys_platform == 'win32'",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.1.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

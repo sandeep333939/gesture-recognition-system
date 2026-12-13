@@ -1,0 +1,53 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+  mirror: true
+
+models:
+  hand_landmarker: "models/hand_landmarker.task"
+  gesture_classifier: "models/gesture_mlp.joblib"
+
+control:
+  min_confidence: 0.72
+  window_size: 8
+  enter_consensus: 6
+  exit_consensus: 4
+  cooldown_sec: 1.2
+  pinch_min_ratio: 0.20
+  pinch_max_ratio: 1.25
+  one_euro_min_cutoff: 1.0
+  one_euro_beta: 0.007
+  volume_deadband_pct: 1.5
+
+actions:
+  open_palm:
+    mode: "discrete"
+    action_type: "media_play_pause"
+    repeatable: false
+
+  thumbs_up:
+    mode: "discrete"
+    action_type: "volume_step_up"
+    delta: 5.0
+    repeatable: true
+
+  thumbs_down:
+    mode: "discrete"
+    action_type: "volume_step_down"
+    delta: -5.0
+    repeatable: true
+
+  fist:
+    mode: "discrete"
+    action_type: "volume_mute_toggle"
+    repeatable: false
+
+  peace_sign:
+    mode: "discrete"
+    action_type: "media_next"
+    repeatable: false
+
+  pinch_volume:
+    mode: "continuous"
+    action_type: "set_volume_percent"
